@@ -6,6 +6,7 @@ window.AINEWS_CONFIG = {
   GITHUB_WORKFLOW: "fetch.yml",
   APP_URL: "https://techgaon.in/ainews/",
   ADMIN_EMAIL: "surajbhanpandey853@gmail.com",
+  ADMIN_EMAILS: ["surajbhanpandey853@gmail.com", "techgaonai@gmail.com"],
   firebase: {
     apiKey: "AIzaSyCTemhSPOGUWqESTBu3ebzfQZGJv2XyMWg",
     authDomain: "petpyaar-a3ea6.firebaseapp.com",
