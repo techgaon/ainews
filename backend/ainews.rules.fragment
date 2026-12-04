@@ -1,7 +1,7 @@
     // AI_NEWS_BEGIN — isolated from all other applications.
     function ainAdmin() {
       return request.auth != null
-        && request.auth.token.email == 'surajbhanpandey853@gmail.com'
+        && request.auth.token.email in ['surajbhanpandey853@gmail.com', 'techgaonai@gmail.com']
         && request.auth.token.email_verified == true
         && request.auth.token.firebase.sign_in_provider == 'google.com';
     }
